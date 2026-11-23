@@ -1,0 +1,608 @@
+[
+ {
+  "fig": 1,
+  "letter": "a",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure1/Figure1_a.pdf"
+ },
+ {
+  "fig": 1,
+  "letter": "b",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure1/Figure1_b.pdf"
+ },
+ {
+  "fig": 1,
+  "letter": "c",
+  "kind": "promote",
+  "file": "supplementary_figures/editable_panels_Supplementary_Figure_1/Supplementary_Figure_1_i.pdf"
+ },
+ {
+  "fig": 1,
+  "letter": "d",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure1e_celltype_GO_KEGG_grid.pdf"
+ },
+ {
+  "fig": 1,
+  "letter": "e",
+  "kind": "keep",
+  "file": "main_figures/enrichment_panels/Figure1e_TRS_umap_blue.pdf"
+ },
+ {
+  "fig": 1,
+  "letter": "f",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure1g_TRS_by_celltype.pdf"
+ },
+ {
+  "fig": 1,
+  "letter": "g",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure1h_sample_TRS_grid.pdf"
+ },
+ {
+  "fig": 1,
+  "letter": "h",
+  "kind": "promote",
+  "file": "main_figures/enrichment_panels/Figure1h_TRS_site_blue.pdf"
+ },
+ {
+  "fig": 1,
+  "letter": "i",
+  "kind": "promote",
+  "file": "supplementary_figures/editable_panels_Supplementary_Figure_2/Supplementary_Figure_2_d.pdf"
+ },
+ {
+  "fig": 1,
+  "letter": "j",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure1/Figure1_e.pdf"
+ },
+ {
+  "fig": 1,
+  "letter": "k",
+  "kind": "redraw",
+  "file": "main_figures/enrichment_panels/Figure1l_five_algorithm_concordance.pdf"
+ },
+ {
+  "fig": 1,
+  "letter": "l",
+  "kind": "redraw",
+  "file": "main_figures/enrichment_panels/Figure1l_mech_two_level.pdf"
+ },
+ {
+  "fig": 1,
+  "letter": "m",
+  "kind": "redraw",
+  "file": "main_figures/enrichment_panels/Figure1m_trs_two_level.pdf"
+ },
+ {
+  "fig": 1,
+  "letter": "n",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure1p_density_UMAP.pdf"
+ },
+ {
+  "fig": 1,
+  "letter": "o",
+  "kind": "redraw",
+  "file": "main_figures/enrichment_panels/Figure1p_key_cell_nomination_matrix_candidate.pdf"
+ },
+ {
+  "fig": 2,
+  "letter": "a",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure2/Figure2_a.pdf"
+ },
+ {
+  "fig": 2,
+  "letter": "b",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure2b_state_density_by_site.pdf"
+ },
+ {
+  "fig": 2,
+  "letter": "c",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure2/Figure2_c.pdf"
+ },
+ {
+  "fig": 2,
+  "letter": "d",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure2d_state_marker_dotplot.pdf"
+ },
+ {
+  "fig": 2,
+  "letter": "e",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure2/Figure2_d.pdf"
+ },
+ {
+  "fig": 2,
+  "letter": "f",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure2/Figure2_e.pdf"
+ },
+ {
+  "fig": 2,
+  "letter": "g",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure2/Figure2_f.pdf"
+ },
+ {
+  "fig": 2,
+  "letter": "h",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure2i_volcano_top15.pdf"
+ },
+ {
+  "fig": 2,
+  "letter": "i",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure2j_cytotrace_grid.pdf"
+ },
+ {
+  "fig": 2,
+  "letter": "j",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure2k_state_summary_z.pdf"
+ },
+ {
+  "fig": 2,
+  "letter": "k",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure2l_DDRTree_direction.pdf"
+ },
+ {
+  "fig": 2,
+  "letter": "l",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure2/Figure2_j.pdf"
+ },
+ {
+  "fig": 2,
+  "letter": "m",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure2n_pseudotime_expression_heatmap.pdf"
+ },
+ {
+  "fig": 3,
+  "letter": "a",
+  "kind": "redraw",
+  "file": "supplementary_figures/enrichment_panels/Figure3a_communication_strength_vector.pdf"
+ },
+ {
+  "fig": 3,
+  "letter": "b",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure3b_outgoing_pathways_sqrt.pdf"
+ },
+ {
+  "fig": 3,
+  "letter": "c",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure3/c.pdf"
+ },
+ {
+  "fig": 3,
+  "letter": "d",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure3/d.pdf"
+ },
+ {
+  "fig": 3,
+  "letter": "e",
+  "kind": "promote",
+  "file": "supplementary_figures/editable_panels_Supplementary_Figure_4/Supplementary_Figure_4_e.pdf"
+ },
+ {
+  "fig": 3,
+  "letter": "f",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure3f_CellChat_pathway_information_flow.pdf"
+ },
+ {
+  "fig": 3,
+  "letter": "g",
+  "kind": "promote",
+  "file": "supplementary_figures/editable_panels_Supplementary_Figure_4/Supplementary_Figure_4_a.pdf"
+ },
+ {
+  "fig": 3,
+  "letter": "h",
+  "kind": "promote",
+  "file": "supplementary_figures/editable_panels_Supplementary_Figure_4/Supplementary_Figure_4_b.pdf"
+ },
+ {
+  "fig": 3,
+  "letter": "i",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure3i_metabolism_violin_grid.pdf"
+ },
+ {
+  "fig": 3,
+  "letter": "j",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure3j_spatial_LR_grid.pdf"
+ },
+ {
+  "fig": 3,
+  "letter": "k",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure3k_spatial_pathway_grid.pdf"
+ },
+ {
+  "fig": 3,
+  "letter": "l",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure3l_spatial_colocalisation_heatmaps.pdf"
+ },
+ {
+  "fig": 4,
+  "letter": "a",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure4a_12section_3state_abundance_grid.pdf"
+ },
+ {
+  "fig": 4,
+  "letter": "b",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure4/Figure4_d.pdf"
+ },
+ {
+  "fig": 4,
+  "letter": "c",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure4c_niche_state_abundance.pdf"
+ },
+ {
+  "fig": 4,
+  "letter": "d",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure4/Figure4_e.pdf"
+ },
+ {
+  "fig": 4,
+  "letter": "e",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure4e_state_share_deviation.pdf"
+ },
+ {
+  "fig": 4,
+  "letter": "f",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure4f_section_concordance.pdf"
+ },
+ {
+  "fig": 4,
+  "letter": "g",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure4g_site_gradient_paired.pdf"
+ },
+ {
+  "fig": 4,
+  "letter": "h",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure4h_trajectory_gene_trends.pdf"
+ },
+ {
+  "fig": 4,
+  "letter": "i",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure4i_morans_i_by_section.pdf"
+ },
+ {
+  "fig": 5,
+  "letter": "a",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure5a_module_score_delta.pdf"
+ },
+ {
+  "fig": 5,
+  "letter": "b",
+  "kind": "promote",
+  "file": "supplementary_figures/editable_panels_Supplementary_Figure_7/Supplementary_Figure_7_a.pdf"
+ },
+ {
+  "fig": 5,
+  "letter": "c",
+  "kind": "promote",
+  "file": "supplementary_figures/editable_panels_Supplementary_Figure_7/Supplementary_Figure_7_c.pdf"
+ },
+ {
+  "fig": 5,
+  "letter": "d",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure5/Figure5_b.pdf"
+ },
+ {
+  "fig": 5,
+  "letter": "e",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure5/Figure5_c.pdf"
+ },
+ {
+  "fig": 5,
+  "letter": "f",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure5f_candidate_external_validation.pdf"
+ },
+ {
+  "fig": 5,
+  "letter": "g",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure5g_model_benchmark.pdf"
+ },
+ {
+  "fig": 5,
+  "letter": "h",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure5h_cindex_internal_external.pdf"
+ },
+ {
+  "fig": 5,
+  "letter": "i",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure5i_univariate_cox.pdf"
+ },
+ {
+  "fig": 5,
+  "letter": "j",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure5l_risk_and_survival.pdf"
+ },
+ {
+  "fig": 5,
+  "letter": "k",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure5k_timeROC_pair.pdf"
+ },
+ {
+  "fig": 5,
+  "letter": "l",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure5j_survival_pair.pdf"
+ },
+ {
+  "fig": 5,
+  "letter": "m",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure5/Figure5_i.pdf"
+ },
+ {
+  "fig": 5,
+  "letter": "n",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure5n_four_gene_spatial_expression.pdf"
+ },
+ {
+  "fig": 5,
+  "letter": "o",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure5o_go_enrichment.pdf"
+ },
+ {
+  "fig": 5,
+  "letter": "p",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure5p_four_gene_GSEA_grid.pdf"
+ },
+ {
+  "fig": 6,
+  "letter": "a",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure6a_risk_by_stage_grid.pdf"
+ },
+ {
+  "fig": 6,
+  "letter": "b",
+  "kind": "promote",
+  "file": "supplementary_figures/editable_panels_Supplementary_Figure_9/Supplementary_Figure_9_a.pdf"
+ },
+ {
+  "fig": 6,
+  "letter": "c",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure6c_multivariable_cox.pdf"
+ },
+ {
+  "fig": 6,
+  "letter": "d",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure6d_nomogram_clean.pdf"
+ },
+ {
+  "fig": 6,
+  "letter": "e",
+  "kind": "promote",
+  "file": "supplementary_figures/editable_panels_Supplementary_Figure_9/Supplementary_Figure_9_d.pdf"
+ },
+ {
+  "fig": 6,
+  "letter": "f",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure6/Figure6_c.pdf"
+ },
+ {
+  "fig": 6,
+  "letter": "g",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure6/Figure6_d.pdf"
+ },
+ {
+  "fig": 6,
+  "letter": "h",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure6h_single_gene_GSEA.pdf"
+ },
+ {
+  "fig": 6,
+  "letter": "i",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure6j_CIBERSORT_stack.pdf"
+ },
+ {
+  "fig": 6,
+  "letter": "j",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure6j2_CIBERSORT_violins.pdf"
+ },
+ {
+  "fig": 6,
+  "letter": "k",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure6/Figure6_e.pdf"
+ },
+ {
+  "fig": 6,
+  "letter": "l",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure6/Figure6_g.pdf"
+ },
+ {
+  "fig": 6,
+  "letter": "m",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure6l_immunity_cycle_diff.pdf"
+ },
+ {
+  "fig": 6,
+  "letter": "n",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure6n_mutation_rate_by_risk.pdf"
+ },
+ {
+  "fig": 6,
+  "letter": "o",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure6m_estimate_violins.pdf"
+ },
+ {
+  "fig": 6,
+  "letter": "p",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure6o_oncoplot.pdf"
+ },
+ {
+  "fig": 7,
+  "letter": "a",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure7/a.pdf"
+ },
+ {
+  "fig": 7,
+  "letter": "b",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure7/b.pdf"
+ },
+ {
+  "fig": 7,
+  "letter": "c",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure7/c.pdf"
+ },
+ {
+  "fig": 7,
+  "letter": "d",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure7/d.pdf"
+ },
+ {
+  "fig": 7,
+  "letter": "e",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure7/e.pdf"
+ },
+ {
+  "fig": 7,
+  "letter": "f",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure7/f.pdf"
+ },
+ {
+  "fig": 7,
+  "letter": "g",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure7/g.pdf"
+ },
+ {
+  "fig": 7,
+  "letter": "h",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure7/h.pdf"
+ },
+ {
+  "fig": 7,
+  "letter": "i",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure7/i.pdf"
+ },
+ {
+  "fig": 7,
+  "letter": "j",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure7/j.pdf"
+ },
+ {
+  "fig": 8,
+  "letter": "a",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure8/b.pdf"
+ },
+ {
+  "fig": 8,
+  "letter": "b",
+  "kind": "promote",
+  "file": "supplementary_figures/editable_panels_Supplementary_Figure_15/Supplementary_Figure_15_b.pdf"
+ },
+ {
+  "fig": 8,
+  "letter": "c",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure8d_GraphBAN_violin.pdf"
+ },
+ {
+  "fig": 8,
+  "letter": "d",
+  "kind": "redraw",
+  "file": "main_figures/enrichment_panels/Figure8d_docking_lollipop.pdf"
+ },
+ {
+  "fig": 8,
+  "letter": "e",
+  "kind": "redraw",
+  "file": "main_figures/enrichment_panels/Figure8f_docked_complex.pdf"
+ },
+ {
+  "fig": 8,
+  "letter": "f",
+  "kind": "promote",
+  "file": "supplementary_figures/editable_panels_Supplementary_Figure_16/Supplementary_Figure_16_f.pdf"
+ },
+ {
+  "fig": 8,
+  "letter": "g",
+  "kind": "new",
+  "file": "main_figures/enrichment_panels/Figure8g_MD_full.pdf"
+ },
+ {
+  "fig": 8,
+  "letter": "h",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure8/f.pdf"
+ },
+ {
+  "fig": 8,
+  "letter": "i",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure8/g.pdf"
+ },
+ {
+  "fig": 8,
+  "letter": "j",
+  "kind": "keep",
+  "file": "main_figures/editable_svg_panels/Figure8/h.pdf"
+ }
+]

@@ -1,0 +1,19 @@
+# Figure environment (Python 3.13), pinned to the versions these figures were
+# built with. The GraphBAN (Python 3.11.8) and docking/MD (3.11.15) environments
+# are separate and are described in python_environments.md.
+matplotlib==3.10.9
+seaborn==0.13.2
+networkx==3.6.1
+openpyxl==3.1.5
+torch==2.11.0
+requests==2.33.1
+tqdm==4.67.3
+numpy==2.4.4
+pandas==2.3.3
+scipy==1.17.1
+lxml==6.1.0
+pymupdf==2.1
+svglib==2.4.0
+reportlab==5.1.0
+python-pptx==1.0.2
+Pillow==11.3.0
